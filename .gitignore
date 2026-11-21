@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.secret
+config.json
+
+# Local browser/session data
+browser_profile/
+**/browser_profile/
+*.cookies.json
+voe_cookies.json
+user_profile.json
+.chrome_browser.*
+.ignore_site_address
+
+# Generated scraper output and diagnostics
+latest_*.json
+latest_*.html
+voe_com_ua_html/
+.scrape.lock
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+
+# Local IDE and OS files
+.vscode/
+.idea/
+*.user
+*.suo
+*.swp
+.DS_Store
+Thumbs.db
+voe_bot.db
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.log
+*_dump.html

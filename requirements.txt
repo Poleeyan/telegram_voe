@@ -1,0 +1,6 @@
+python-telegram-bot>=22.0,<23
+playwright>=1.40,<2
+httpx>=0.28,<1
+# zoneinfo database for Windows (without it the bot silently falls back to the
+# host timezone).
+tzdata>=2024.1

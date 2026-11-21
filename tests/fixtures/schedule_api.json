@@ -1,0 +1,450 @@
+[
+  {
+    "url": "/api/search.php",
+    "data": {
+      "ok": true,
+      "type": "address",
+      "addresses": [],
+      "tables": [
+        {
+          "listnum": "2.1",
+          "header": [
+            "Часові проміжки",
+            "00-01",
+            "01-02",
+            "02-03",
+            "03-04",
+            "04-05",
+            "05-06",
+            "06-07",
+            "07-08",
+            "08-09",
+            "09-10",
+            "10-11",
+            "11-12",
+            "12-13",
+            "13-14",
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23",
+            "23-24"
+          ],
+          "rows": [
+            {
+              "date": "2026-11-20",
+              "label": "Пт 20.11",
+              "class": "current_day",
+              "cells": [
+                {
+                  "hour": "00-01",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "01-02",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "02-03",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "03-04",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "04-05",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "05-06",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "06-07",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "07-08",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "08-09",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "09-10",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "10-11",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "11-12",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "12-13",
+                  "segments": [
+                    {
+                      "start": 0,
+                      "size": 100,
+                      "type": "confirm_4",
+                      "level": 4,
+                      "label": "12:00-12:59"
+                    }
+                  ],
+                  "class": "has_disconnection confirm_4"
+                },
+                {
+                  "hour": "13-14",
+                  "segments": [
+                    {
+                      "start": 0,
+                      "size": 100,
+                      "type": "confirm_4",
+                      "level": 4,
+                      "label": "13:00-13:59"
+                    }
+                  ],
+                  "class": "has_disconnection confirm_4"
+                },
+                {
+                  "hour": "14-15",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "15-16",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "16-17",
+                  "segments": [
+                    {
+                      "start": 0,
+                      "size": 100,
+                      "type": "confirm_3",
+                      "level": 3,
+                      "label": "16:00-16:59"
+                    }
+                  ],
+                  "class": "has_disconnection confirm_3"
+                },
+                {
+                  "hour": "17-18",
+                  "segments": [
+                    {
+                      "start": 0,
+                      "size": 100,
+                      "type": "confirm_3",
+                      "level": 3,
+                      "label": "17:00-17:59"
+                    }
+                  ],
+                  "class": "has_disconnection confirm_3"
+                },
+                {
+                  "hour": "18-19",
+                  "segments": [
+                    {
+                      "start": 0,
+                      "size": 100,
+                      "type": "confirm_3",
+                      "level": 3,
+                      "label": "18:00-18:59"
+                    }
+                  ],
+                  "class": "has_disconnection confirm_3"
+                },
+                {
+                  "hour": "19-20",
+                  "segments": [
+                    {
+                      "start": 0,
+                      "size": 100,
+                      "type": "confirm_3",
+                      "level": 3,
+                      "label": "19:00-19:59"
+                    }
+                  ],
+                  "class": "has_disconnection confirm_3"
+                },
+                {
+                  "hour": "20-21",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "21-22",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "22-23",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "23-24",
+                  "segments": [],
+                  "class": "no_disconnection"
+                }
+              ]
+            }
+          ],
+          "message": {
+            "type": 3,
+            "title": "Активних відключень не знайдено",
+            "text": "Перевірте також розділ <a href=\"https://voe.com.ua/disconnection/emergency\" rel=\"noopener noreferrer\">аварійних відключень</a> на офіційному сайті."
+          },
+          "reserve": 1,
+          "empty": false
+        }
+      ]
+    }
+  },
+  {
+    "url": "https://disconnection.voe.com.ua/api/search.php",
+    "data": {
+      "ok": true,
+      "type": "address",
+      "addresses": [],
+      "tables": [
+        {
+          "listnum": "2.1",
+          "header": [
+            "Часові проміжки",
+            "00-01",
+            "01-02",
+            "02-03",
+            "03-04",
+            "04-05",
+            "05-06",
+            "06-07",
+            "07-08",
+            "08-09",
+            "09-10",
+            "10-11",
+            "11-12",
+            "12-13",
+            "13-14",
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23",
+            "23-24"
+          ],
+          "rows": [
+            {
+              "date": "2026-11-20",
+              "label": "Пт 20.11",
+              "class": "current_day",
+              "cells": [
+                {
+                  "hour": "00-01",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "01-02",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "02-03",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "03-04",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "04-05",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "05-06",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "06-07",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "07-08",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "08-09",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "09-10",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "10-11",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "11-12",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "12-13",
+                  "segments": [
+                    {
+                      "start": 0,
+                      "size": 100,
+                      "type": "confirm_4",
+                      "level": 4,
+                      "label": "12:00-12:59"
+                    }
+                  ],
+                  "class": "has_disconnection confirm_4"
+                },
+                {
+                  "hour": "13-14",
+                  "segments": [
+                    {
+                      "start": 0,
+                      "size": 100,
+                      "type": "confirm_4",
+                      "level": 4,
+                      "label": "13:00-13:59"
+                    }
+                  ],
+                  "class": "has_disconnection confirm_4"
+                },
+                {
+                  "hour": "14-15",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "15-16",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "16-17",
+                  "segments": [
+                    {
+                      "start": 0,
+                      "size": 100,
+                      "type": "confirm_3",
+                      "level": 3,
+                      "label": "16:00-16:59"
+                    }
+                  ],
+                  "class": "has_disconnection confirm_3"
+                },
+                {
+                  "hour": "17-18",
+                  "segments": [
+                    {
+                      "start": 0,
+                      "size": 100,
+                      "type": "confirm_3",
+                      "level": 3,
+                      "label": "17:00-17:59"
+                    }
+                  ],
+                  "class": "has_disconnection confirm_3"
+                },
+                {
+                  "hour": "18-19",
+                  "segments": [
+                    {
+                      "start": 0,
+                      "size": 100,
+                      "type": "confirm_3",
+                      "level": 3,
+                      "label": "18:00-18:59"
+                    }
+                  ],
+                  "class": "has_disconnection confirm_3"
+                },
+                {
+                  "hour": "19-20",
+                  "segments": [
+                    {
+                      "start": 0,
+                      "size": 100,
+                      "type": "confirm_3",
+                      "level": 3,
+                      "label": "19:00-19:59"
+                    }
+                  ],
+                  "class": "has_disconnection confirm_3"
+                },
+                {
+                  "hour": "20-21",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "21-22",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "22-23",
+                  "segments": [],
+                  "class": "no_disconnection"
+                },
+                {
+                  "hour": "23-24",
+                  "segments": [],
+                  "class": "no_disconnection"
+                }
+              ]
+            }
+          ],
+          "message": {
+            "type": 3,
+            "title": "Активних відключень не знайдено",
+            "text": "Перевірте також розділ <a href=\"https://voe.com.ua/disconnection/emergency\" rel=\"noopener noreferrer\">аварійних відключень</a> на офіційному сайті."
+          },
+          "reserve": 1,
+          "empty": false
+        }
+      ]
+    }
+  }
+]
